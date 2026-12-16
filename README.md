@@ -3,19 +3,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="description" content="Micheal Gumisiriza — I am continually learning about what it means to be human alongside others: how we show up for one another, build meaningful connections, organise ourselves and create change together.">
+<meta name="description" content="Micheal Gumisiriza — A curious learner, community builder and writer exploring humanity, relationships, agency and regenerative futures.">
 
-<title>Micheal Gumisiriza | People Shape the Future</title>
+<title>Micheal Gumisiriza | Beyond Labels. Beyond Limitations.</title>
 
 <style>
 :root {
-  --paper: #f6f3eb;
+  --paper: #f5f4ed;
   --white: #fffefa;
+  --sage-bg: #edf1e9;
+  --sand-bg: #f0eae0;
   --green: #29483b;
-  --ink: #26362f;
-  --muted: #68736c;
-  --ochre: #b99360;
-  --line: #dedbd0;
+  --deep-green: #20392f;
+  --ink: #293830;
+  --muted: #707b72;
+  --sage: #829982;
+  --ochre: #b58c5c;
+  --clay: #b97860;
+  --line: #dedfd3;
   --serif: Georgia, "Times New Roman", serif;
   --sans: Arial, Helvetica, sans-serif;
 }
@@ -35,13 +40,16 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+  transition: color .3s ease, background .3s ease,
+              border-color .3s ease, transform .3s ease;
 }
 
-a:hover { color: var(--ochre); }
+a:hover { color: var(--clay); }
 
 img {
   display: block;
   width: 100%;
+  transition: transform .7s ease;
 }
 
 .wrap {
@@ -53,7 +61,8 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(246,243,235,.97);
+  background: rgba(245,244,237,.94);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -82,6 +91,11 @@ header {
   color: var(--muted);
 }
 
+.navlinks a:hover {
+  color: var(--green);
+  transform: translateY(-2px);
+}
+
 .menu {
   display: none;
   padding: 9px 14px;
@@ -94,7 +108,7 @@ header {
 /* HERO */
 
 .hero {
-  padding: 85px 0 90px;
+  padding: 85px 0 75px;
   display: grid;
   grid-template-columns: 1.05fr .75fr;
   gap: 85px;
@@ -102,7 +116,7 @@ header {
 }
 
 .eyebrow {
-  color: var(--ochre);
+  color: var(--clay);
   font-size: 11px;
   font-weight: bold;
   text-transform: uppercase;
@@ -116,13 +130,13 @@ h1, h2, h3 {
 }
 
 h1 {
-  font-size: clamp(55px, 7vw, 88px);
+  font-size: clamp(48px, 6.5vw, 79px);
   letter-spacing: -.045em;
   margin: 23px 0;
 }
 
 h1 em {
-  color: #778b79;
+  color: var(--sage);
   font-weight: 400;
 }
 
@@ -155,6 +169,7 @@ h1 em {
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: .09em;
+  transition: all .3s ease;
 }
 
 .btn.primary {
@@ -167,12 +182,13 @@ h1 em {
 }
 
 .btn:hover {
-  background: var(--ochre);
+  background: var(--clay);
   color: white;
-  border-color: var(--ochre);
+  border-color: var(--clay);
+  transform: translateY(-3px);
 }
 
-/* DEDICATED PORTRAIT */
+/* PORTRAIT */
 
 .portrait-area {
   position: relative;
@@ -185,13 +201,17 @@ h1 em {
   height: 510px;
   background: #dce3d9;
   overflow: hidden;
-  border-radius: 2px;
+  border-radius: 3px;
 }
 
 .portrait-frame img {
   height: 100%;
   object-fit: cover;
   object-position: center 28%;
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.035);
 }
 
 .portrait-caption {
@@ -206,7 +226,7 @@ h1 em {
   position: absolute;
   top: -22px;
   right: -22px;
-  background: var(--ochre);
+  background: var(--clay);
   color: white;
   width: 75px;
   height: 75px;
@@ -214,7 +234,65 @@ h1 em {
   place-items: center;
   font-family: var(--serif);
   font-size: 25px;
+  z-index: 2;
 }
+
+/* FEATURED REFLECTION */
+
+.featured {
+  background: var(--deep-green);
+  color: var(--paper);
+  padding: 65px 0;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.featured .section-label {
+  color: #d1ad7b;
+}
+
+.featured h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin: 12px 0 18px;
+}
+
+.featured p {
+  color: #d1dbd1;
+  font-size: 14px;
+}
+
+.featured-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #172d24;
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+.featured-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: #e2c69f;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #b58c5c;
+  padding-bottom: 4px;
+}
+
+.video-link:hover { color: white; }
 
 /* GENERAL SECTIONS */
 
@@ -223,13 +301,19 @@ h1 em {
   border-top: 1px solid var(--line);
 }
 
+#story { background: var(--paper); }
+#journey { background: var(--sage-bg); }
+#work { background: var(--paper); }
+#writing { background: var(--sand-bg); }
+#leadership { background: var(--sage-bg); }
+
 .section-heading {
   max-width: 780px;
   margin-bottom: 43px;
 }
 
 .section-label {
-  color: var(--ochre);
+  color: var(--clay);
   font-size: 10px;
   font-weight: bold;
   letter-spacing: .17em;
@@ -251,7 +335,7 @@ h2 {
   margin-top: 19px;
 }
 
-/* PERSONAL STORY AND LAKE MUTANDA */
+/* PERSONAL STORY */
 
 .story-grid {
   display: grid;
@@ -266,9 +350,17 @@ h2 {
   margin-bottom: 19px;
 }
 
+.story-image {
+  overflow: hidden;
+}
+
 .story-image img {
   height: 390px;
   object-fit: cover;
+}
+
+.story-image:hover img {
+  transform: scale(1.025);
 }
 
 .image-caption {
@@ -284,7 +376,7 @@ h2 {
   font-size: 30px;
   line-height: 1.3;
   color: var(--green);
-  border-left: 2px solid var(--ochre);
+  border-left: 2px solid var(--clay);
   padding-left: 23px;
   margin: 30px 0;
 }
@@ -303,10 +395,16 @@ h2 {
   background: var(--white);
   padding: 23px;
   min-height: 175px;
+  transition: background .3s ease, transform .3s ease;
+}
+
+.milestone:hover {
+  background: #f5f0e6;
+  transform: translateY(-3px);
 }
 
 .year {
-  color: var(--ochre);
+  color: var(--clay);
   font-size: 10px;
   font-weight: bold;
   letter-spacing: .12em;
@@ -323,7 +421,7 @@ h2 {
   margin: 0;
 }
 
-/* WORK AND GRASSROOTS PHOTOGRAPHS */
+/* WORK */
 
 .work-grid {
   display: grid;
@@ -336,10 +434,18 @@ h2 {
   padding: 27px;
   border: 1px solid var(--line);
   min-height: 245px;
+  transition: transform .35s ease, box-shadow .35s ease,
+              border-color .35s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(41,72,59,.08);
+  border-color: #b3c1b0;
 }
 
 .work-card .number {
-  color: var(--ochre);
+  color: var(--clay);
   font-size: 10px;
   letter-spacing: .14em;
   font-weight: bold;
@@ -363,21 +469,7 @@ h2 {
   color: var(--green);
 }
 
-.fieldwork {
-  margin-top: 48px;
-  display: grid;
-  grid-template-columns: 1.25fr .75fr;
-  gap: 20px;
-}
-
-.fieldwork img {
-  height: 340px;
-  object-fit: cover;
-}
-
-.fieldwork-secondary img {
-  height: 340px;
-}
+.work-card a:hover { color: var(--clay); }
 
 /* WRITING */
 
@@ -390,7 +482,10 @@ h2 {
 .publication {
   padding: 22px 0;
   border-top: 1px solid var(--line);
+  transition: padding-left .3s ease;
 }
+
+.publication:hover { padding-left: 8px; }
 
 .publication-meta {
   color: #96774f;
@@ -421,6 +516,11 @@ h2 {
   font-weight: bold;
   border-bottom: 1px solid var(--ochre);
   padding-bottom: 3px;
+}
+
+.read-link:hover {
+  color: var(--clay);
+  border-color: var(--clay);
 }
 
 /* LEADERSHIP */
@@ -454,14 +554,12 @@ h2 {
 /* CONTACT */
 
 .contact {
-  background: var(--green);
+  background: var(--deep-green);
   color: var(--paper);
   padding: 80px 0;
 }
 
-.contact h2 {
-  max-width: 720px;
-}
+.contact h2 { max-width: 720px; }
 
 .contact p {
   max-width: 620px;
@@ -489,12 +587,18 @@ h2 {
   margin-top: 10px;
 }
 
+.contact .btn:hover {
+  background: var(--clay);
+  border-color: var(--clay);
+}
+
 /* FOOTER */
 
 footer {
   padding: 27px 0;
   font-size: 11px;
   color: var(--muted);
+  background: var(--paper);
 }
 
 .footer-inner {
@@ -514,17 +618,15 @@ footer {
   }
 
   .portrait-frame { height: 410px; }
-
   .timeline { grid-template-columns: 1fr 1fr; }
-
   .work-grid { grid-template-columns: 1fr 1fr; }
+  .featured-grid { gap: 30px; }
 }
 
 @media(max-width: 600px) {
   .wrap { width: calc(100% - 34px); }
 
   .nav { min-height: 65px; }
-
   .menu { display: block; }
 
   .navlinks {
@@ -548,8 +650,7 @@ footer {
     gap: 45px;
   }
 
-  h1 { font-size: 57px; }
-
+  h1 { font-size: 53px; }
   .hero-intro { font-size: 20px; }
 
   .portrait-area {
@@ -558,14 +659,15 @@ footer {
   }
 
   .portrait-frame { height: 410px; }
-
   .portrait-number { right: 0; }
+
+  .featured { padding: 55px 0; }
+  .featured-grid { grid-template-columns: 1fr; gap: 25px; }
 
   .section { padding: 62px 0; }
 
   .story-grid,
   .leadership-grid,
-  .fieldwork,
   .publications {
     grid-template-columns: 1fr;
     gap: 25px;
@@ -573,15 +675,22 @@ footer {
 
   .story-image img { height: 280px; }
 
-  .fieldwork img,
-  .fieldwork-secondary img { height: 260px; }
-
   .timeline,
   .work-grid { grid-template-columns: 1fr; }
 
   .milestone { min-height: auto; }
-
   .footer-inner { flex-direction: column; }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
 }
 </style>
 </head>
@@ -593,7 +702,12 @@ footer {
     <a class="brand" href="#home">GUMISIRIZA</a>
 
     <button class="menu" aria-label="Toggle navigation"
-      onclick="document.querySelector('.navlinks').classList.toggle('open')">
+      aria-expanded="false"
+      onclick="
+        const nav = document.querySelector('.navlinks');
+        nav.classList.toggle('open');
+        this.setAttribute('aria-expanded', nav.classList.contains('open'));
+      ">
       Menu ☰
     </button>
 
@@ -616,15 +730,14 @@ footer {
   <div>
     <div class="eyebrow">Micheal Gumisiriza · Uganda · East Africa</div>
 
-    <h1>People shape<br>the <em>future.</em></h1>
+    <h1>Beyond labels.<br>Beyond limitations.<br>Back to our <em>humanity.</em></h1>
 
     <div class="hero-intro">
-      Working alongside people and organisations creating
-      more locally rooted, inclusive and regenerative futures.
+      A curious learner, community builder and writer, exploring what becomes possible when we see one another beyond the labels.
     </div>
 
     <p class="hero-copy">
-      Working across refugee-led development, localisation and social innovation, I am interested in reimagining how we relate, organise and build more human, inclusive and regenerative futures.
+      I am continually learning about what it means to be human alongside others: how we show up for one another, build meaningful connections, organise ourselves and create change together.
     </p>
 
     <div class="actions">
@@ -642,12 +755,46 @@ footer {
     </div>
 
     <div class="portrait-caption">
-      Micheal Gumisiriza · Programme Lead · Writer
+      Micheal Gumisiriza · Learner · Community Builder · Writer
     </div>
   </div>
 
 </section>
 
+<!-- FEATURED REFLECTION -->
+
+<section class="featured">
+  <div class="wrap featured-grid">
+
+    <div>
+      <div class="section-label">A reflection / Watch</div>
+
+      <h2>Funding the diversity of refugee women's movements.</h2>
+
+      <p>
+        What does it mean to fund women-led organisations in the refugee space? Perhaps it begins by recognising that refugee women and their organisations are not all the same. Their realities, ambitions, strengths and approaches are diverse. Our funding approaches should reflect that diversity.
+      </p>
+
+      <a class="video-link"
+         href="https://www.youtube.com/shorts/An_a83QzPeM"
+         target="_blank" rel="noopener">
+        Watch on YouTube ↗
+      </a>
+    </div>
+
+    <div class="featured-video">
+      <iframe
+        src="https://www.youtube.com/embed/An_a83QzPeM"
+        title="Pluralistic funding for refugee women-led organisations"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
 
 <!-- ABOUT -->
 
@@ -677,7 +824,7 @@ footer {
         </p>
 
         <p>
-          In 2021, I joined Cohere, formely Xavier Project,  in Rwamwanja.
+          In 2021, I joined Cohere, formerly Xavier Project, in Rwamwanja.
           Working alongside refugee leaders and grassroots
           organisations changed how I understand development,
           power and the knowledge held within communities.
@@ -712,7 +859,6 @@ footer {
     </div>
   </div>
 </section>
-
 
 <!-- JOURNEY -->
 
@@ -782,7 +928,6 @@ footer {
   </div>
 </section>
 
-
 <!-- WORK -->
 
 <section class="section" id="work">
@@ -837,33 +982,8 @@ footer {
 
     </div>
 
-    <!-- GRASSROOTS LEADERS PHOTO -->
-
-    <div class="fieldwork">
-
-      <div>
-        <img src="grassroots-leaders.jpg"
-             alt="Micheal interacting with grassroots leaders">
-        <div class="image-caption">
-          Learning and exchanging with grassroots leaders
-        </div>
-      </div>
-
-      <!-- THIRD PHOTO SLOT -->
-
-      <div class="fieldwork-secondary">
-        <img src="community-work.jpg"
-             alt="Community engagement and fieldwork">
-        <div class="image-caption">
-          Community engagement · Field reflections
-        </div>
-      </div>
-
-    </div>
-
   </div>
 </section>
-
 
 <!-- WRITING -->
 
@@ -887,9 +1007,7 @@ footer {
           The New Humanitarian · 13 May 2026
         </div>
         <h3>Beyond "Victimhood"</h3>
-        <p>
-          Moving beyond victimhood in the localisation debate.
-        </p>
+        <p>Moving beyond victimhood in the localisation debate.</p>
         <a class="read-link"
            href="https://www.thenewhumanitarian.org/opinion/2026/05/13/moving-beyond-victimhood-localisation-debate"
            target="_blank" rel="noopener">Read publication ↗</a>
@@ -900,9 +1018,7 @@ footer {
           Forced Migration Review · 15 November 2025
         </div>
         <h3>Climate Reality Check</h3>
-        <p>
-          When climate change blows off your roof and nobody comes.
-        </p>
+        <p>When climate change blows off your roof and nobody comes.</p>
         <a class="read-link"
            href="https://www.fmreview.org/climate-choices/gumisiriza/"
            target="_blank" rel="noopener">Read publication ↗</a>
@@ -924,9 +1040,7 @@ footer {
           The New Humanitarian · 11 July 2025
         </div>
         <h3>Rights, Not Rations</h3>
-        <p>
-          How human relationships can reshape refugee policy.
-        </p>
+        <p>How human relationships can reshape refugee policy.</p>
         <a class="read-link"
            href="https://www.thenewhumanitarian.org/opinion/2025/07/11/rights-not-rations-how-human-relationships-can-reshape-refugee-policy"
            target="_blank" rel="noopener">Read publication ↗</a>
@@ -937,9 +1051,7 @@ footer {
           The New Humanitarian · 16 April 2025
         </div>
         <h3>Stopping Aid Altogether</h3>
-        <p>
-          What if we stopped aid altogether in Uganda?
-        </p>
+        <p>What if we stopped aid altogether in Uganda?</p>
         <a class="read-link"
            href="https://www.thenewhumanitarian.org/opinion/2025/04/16/what-if-we-stopped-aid-altogether-refugee-uganda"
            target="_blank" rel="noopener">Read publication ↗</a>
@@ -950,9 +1062,7 @@ footer {
           We Are Cohere · 15 September 2026
         </div>
         <h3>What Refugees Could Build</h3>
-        <p>
-          Rethinking refugee capabilities, ideas and agency.
-        </p>
+        <p>Rethinking refugee capabilities, ideas and agency.</p>
         <a class="read-link"
            href="https://www.wearecohere.org/blogs"
            target="_blank" rel="noopener">Explore Cohere blogs ↗</a>
@@ -963,9 +1073,7 @@ footer {
           We Are Cohere Blogs · 5 February 2026
         </div>
         <h3>Listening from the Ground</h3>
-        <p>
-          Learning from conversations with refugee communities.
-        </p>
+        <p>Learning from conversations with refugee communities.</p>
         <a class="read-link"
            href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/"
            target="_blank" rel="noopener">Visit author archive ↗</a>
@@ -976,9 +1084,7 @@ footer {
           We Are Cohere Blogs · 8 July 2025
         </div>
         <h3>Visibility vs. Value</h3>
-        <p>
-          When visibility replaces value in community engagement.
-        </p>
+        <p>When visibility replaces value in community engagement.</p>
         <a class="read-link"
            href="https://blogs.wearecohere.org/index.php/2025/07/08/voices-from-the-ground-when-visibility-replaces-value/"
            target="_blank" rel="noopener">Read article ↗</a>
@@ -989,9 +1095,7 @@ footer {
           We Are Cohere Blogs · 2 May 2025
         </div>
         <h3>Unrestricted Funding Lifeline</h3>
-        <p>
-          Why unrestricted funding is a lifeline, not a risk.
-        </p>
+        <p>Why unrestricted funding is a lifeline, not a risk.</p>
         <a class="read-link"
            href="https://wearecohere.org"
            target="_blank" rel="noopener">Visit We Are Cohere ↗</a>
@@ -1012,10 +1116,8 @@ footer {
       </article>
 
     </div>
-
   </div>
 </section>
-
 
 <!-- LEADERSHIP -->
 
@@ -1066,7 +1168,6 @@ footer {
   </div>
 </section>
 
-
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
@@ -1093,8 +1194,7 @@ footer {
     </div>
 
     <div class="actions">
-      <a class="btn"
-         href="mailto:byuma85@gmail.com">
+      <a class="btn" href="mailto:byuma85@gmail.com">
         Send me an email
       </a>
 
@@ -1122,13 +1222,9 @@ footer {
       © <span id="year"></span> Micheal Gumisiriza
     </div>
 
-    <div>
-      A journey of becoming.
-    </div>
+    <div>A journey of becoming.</div>
 
-    <div>
-      gumisiriza.com
-    </div>
+    <div>gumisiriza.com</div>
   </div>
 </footer>
 
@@ -1139,9 +1235,11 @@ document.getElementById("year").textContent =
 document.querySelectorAll(".navlinks a").forEach(link => {
   link.addEventListener("click", () => {
     document.querySelector(".navlinks").classList.remove("open");
+    document.querySelector(".menu").setAttribute("aria-expanded", "false");
   });
 });
 </script>
+
 </body>
 </html>
 
