@@ -1,4 +1,3 @@
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -1145,6 +1144,8 @@ document.querySelectorAll(".navlinks a").forEach(link => {
   });
 });
 </script>
+</body>
+</html>
 
 </body>
 </html>
