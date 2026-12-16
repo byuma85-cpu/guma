@@ -639,7 +639,7 @@ footer {
     <div class="portrait-number">MG</div>
 
     <div class="portrait-frame">
-      <img src="micheal-gumisiriza.webp"
+      <img src="Micheal Gumisiriza_Photo.jpg"
            alt="Portrait of Micheal Gumisiriza">
     </div>
 
@@ -664,7 +664,7 @@ footer {
         My name, Gumisiriza, means "persevere".
         I have come to understand it not simply as an
         instruction to endure, but as an invitation to keep
-        learning and create more room for others.
+        learning and create more seats for others on my kitchen table.
       </p>
     </div>
 
@@ -679,7 +679,7 @@ footer {
         </p>
 
         <p>
-          In 2021, I joined Xavier Project in Rwamwanja.
+          In 2021, I joined Cohere, formely Xavier Project,  in Rwamwanja.
           Working alongside refugee leaders and grassroots
           organisations changed how I understand development,
           power and the knowledge held within communities.
@@ -777,7 +777,7 @@ footer {
       <article class="milestone">
         <div class="year">ONGOING</div>
         <h3>Still becoming</h3>
-        <p>Exploring regenerative approaches, community finance and social enterprise.</p>
+        <p>Exploring regenerative humanitarian response approaches, community finance and social enterprise especially in the refugee space.</p>
       </article>
 
     </div>
@@ -819,7 +819,7 @@ footer {
         <h3>Connection and peer learning</h3>
         <p>
           Connecting grassroots innovators and practitioners
-          through knowledge exchange, relationships and
+          through knowledge exchange, human relationships and
           ecosystem-building.
         </p>
         <a href="https://reframe.network/"
@@ -844,7 +844,7 @@ footer {
     <div class="fieldwork">
 
       <div>
-        <img src="grassroot-leaders.jpg"
+        <img src="Grassroot-leaders.jpg"
              alt="Micheal interacting with grassroots leaders">
         <div class="image-caption">
           Learning and exchanging with grassroots leaders
