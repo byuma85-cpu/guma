@@ -3,7 +3,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="description" content="Micheal Gumisiriza — Programme Lead, partnerships builder and writer working across refugee-led development, localisation and community-driven change.">
+<meta name="description" content="Micheal Gumisiriza — I am continually learning about what it means to be human alongside others: how we show up for one another, build meaningful connections, organise ourselves and create change together.">
 
 <title>Micheal Gumisiriza | People Shape the Future</title>
 
@@ -624,9 +624,7 @@ footer {
     </div>
 
     <p class="hero-copy">
-      I am a development practitioner, partnerships builder
-      and writer working across refugee-led development,
-      localisation, social innovation and community-driven change.
+      Working across refugee-led development, localisation and social innovation, I am interested in reimagining how we relate, organise and build more human, inclusive and regenerative futures.
     </p>
 
     <div class="actions">
@@ -796,7 +794,7 @@ footer {
       <p class="intro">
         My work focuses on relationships, resources and
         enabling conditions that help grassroots organisations
-        and community-led initiatives grow.
+        and community-led initiatives flourish.
       </p>
     </div>
 
