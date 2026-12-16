@@ -844,7 +844,7 @@ footer {
     <div class="fieldwork">
 
       <div>
-        <img src="Grassroot-leaders.jpg"
+        <img src="grassroots-leaders.jpg"
              alt="Micheal interacting with grassroots leaders">
         <div class="image-caption">
           Learning and exchanging with grassroots leaders
