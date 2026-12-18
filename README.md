@@ -46,6 +46,48 @@ a {
 
 a:hover { color: var(--clay); }
 
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 4px;
+}
+
+/* QUIET WISDOM STRIP */
+.wisdom-bar {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #183b32 0%, #285344 48%, #477f79 100%);
+  border-bottom: 1px solid rgba(255,255,255,.14);
+  white-space: nowrap;
+  padding: 8px 0;
+}
+.wisdom-track {
+  display: flex;
+  width: max-content;
+  animation: wisdom-scroll 42s linear infinite;
+  will-change: transform;
+}
+.wisdom-track a,
+.wisdom-track span {
+  flex: 0 0 auto;
+  padding-right: 110px;
+  color: #f2e8d5;
+  font-family: var(--serif);
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: .045em;
+}
+.wisdom-track a:hover {
+  color: #ffffff;
+}
+.wisdom-bar:hover .wisdom-track {
+  animation-play-state: paused;
+}
+@keyframes wisdom-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+
 img {
   display: block;
   width: 100%;
@@ -61,9 +103,10 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(245,244,237,.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
+  background: rgba(247,245,237,.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(40,83,68,.16);
+  box-shadow: 0 5px 24px rgba(24,59,50,.045);
 }
 
 .nav {
@@ -240,9 +283,11 @@ h1 em {
 /* FEATURED REFLECTION */
 
 .featured {
-  background: var(--deep-green);
+  background: linear-gradient(118deg, #183b32 0%, #285344 54%, #356c61 100%);
   color: var(--paper);
   padding: 65px 0;
+  position: relative;
+  overflow: hidden;
 }
 
 .featured-grid {
@@ -301,11 +346,11 @@ h1 em {
   border-top: 1px solid var(--line);
 }
 
-#story { background: var(--paper); }
-#journey { background: var(--sage-bg); }
-#work { background: var(--paper); }
-#writing { background: var(--sand-bg); }
-#leadership { background: var(--sage-bg); }
+#story { background: linear-gradient(135deg, #f7f5ed 0%, #f2f1e8 100%); }
+#journey { background: linear-gradient(135deg, #e8eee5 0%, #edf0e5 55%, #e2ebe4 100%); }
+#work { background: linear-gradient(135deg, #fffefa 0%, #f5f4ed 100%); }
+#writing { background: linear-gradient(135deg, #f2e8dc 0%, #f5eee5 52%, #eee8dc 100%); }
+#leadership { background: linear-gradient(135deg, #e8eee5 0%, #e6ece7 100%); }
 
 .section-heading {
   max-width: 780px;
@@ -430,9 +475,11 @@ h2 {
 }
 
 .work-card {
-  background: var(--white);
+  background: linear-gradient(145deg, #fffefa 0%, #f8f7f0 100%);
   padding: 27px;
   border: 1px solid var(--line);
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--sage), var(--ochre), var(--clay)) 1;
   min-height: 245px;
   transition: transform .35s ease, box-shadow .35s ease,
               border-color .35s ease;
@@ -470,6 +517,48 @@ h2 {
 }
 
 .work-card a:hover { color: var(--clay); }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 4px;
+}
+
+/* QUIET WISDOM STRIP */
+.wisdom-bar {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #183b32 0%, #285344 48%, #477f79 100%);
+  border-bottom: 1px solid rgba(255,255,255,.14);
+  white-space: nowrap;
+  padding: 8px 0;
+}
+.wisdom-track {
+  display: flex;
+  width: max-content;
+  animation: wisdom-scroll 42s linear infinite;
+  will-change: transform;
+}
+.wisdom-track a,
+.wisdom-track span {
+  flex: 0 0 auto;
+  padding-right: 110px;
+  color: #f2e8d5;
+  font-family: var(--serif);
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: .045em;
+}
+.wisdom-track a:hover {
+  color: #ffffff;
+}
+.wisdom-bar:hover .wisdom-track {
+  animation-play-state: paused;
+}
+@keyframes wisdom-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
 
 /* WRITING */
 
@@ -554,7 +643,7 @@ h2 {
 /* CONTACT */
 
 .contact {
-  background: var(--deep-green);
+  background: linear-gradient(115deg, #183b32 0%, #285344 48%, #477f79 100%);
   color: var(--paper);
   padding: 80px 0;
 }
@@ -598,7 +687,7 @@ footer {
   padding: 27px 0;
   font-size: 11px;
   color: var(--muted);
-  background: var(--paper);
+  background: linear-gradient(90deg, #f7f5ed 0%, #edf0e7 50%, #f2e8dc 100%);
 }
 
 .footer-inner {
@@ -627,6 +716,11 @@ footer {
   .wrap { width: calc(100% - 34px); }
 
   .nav { min-height: 65px; }
+  .wisdom-bar { padding: 7px 0; }
+  .wisdom-track a, .wisdom-track span {
+    font-size: 10px;
+    padding-right: 75px;
+  }
   .menu { display: block; }
 
   .navlinks {
@@ -686,7 +780,7 @@ footer {
 
 @media(prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-
+  .wisdom-track { animation: none; }
   *, *::before, *::after {
     transition-duration: .01ms !important;
     animation-duration: .01ms !important;
@@ -698,6 +792,12 @@ footer {
 <body>
 
 <header>
+  <div class="wisdom-bar" aria-label="A reflection by Adama Coulibaly">
+    <div class="wisdom-track">
+      <a href="#home">“Wisdom is a path. Walk it, and pass it on.” — Adama Coulibaly</a>
+      <span aria-hidden="true">“Wisdom is a path. Walk it, and pass it on.” — Adama Coulibaly</span>
+    </div>
+  </div>
   <div class="wrap nav">
     <a class="brand" href="#home">GUMISIRIZA</a>
 
