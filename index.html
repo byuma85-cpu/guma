@@ -46,6 +46,48 @@ a {
 
 a:hover { color: var(--clay); }
 
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 4px;
+}
+
+/* QUIET WISDOM STRIP */
+.wisdom-bar {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #183b32 0%, #285344 48%, #477f79 100%);
+  border-bottom: 1px solid rgba(255,255,255,.14);
+  white-space: nowrap;
+  padding: 8px 0;
+}
+.wisdom-track {
+  display: flex;
+  width: max-content;
+  animation: wisdom-scroll 42s linear infinite;
+  will-change: transform;
+}
+.wisdom-track a,
+.wisdom-track span {
+  flex: 0 0 auto;
+  padding-right: 110px;
+  color: #f2e8d5;
+  font-family: var(--serif);
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: .045em;
+}
+.wisdom-track a:hover {
+  color: #ffffff;
+}
+.wisdom-bar:hover .wisdom-track {
+  animation-play-state: paused;
+}
+@keyframes wisdom-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+
 img {
   display: block;
   width: 100%;
@@ -61,9 +103,10 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(245,244,237,.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
+  background: rgba(247,245,237,.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(40,83,68,.16);
+  box-shadow: 0 5px 24px rgba(24,59,50,.045);
 }
 
 .nav {
@@ -237,43 +280,14 @@ h1 em {
   z-index: 2;
 }
 
-/* AFRICAN WISDOM */
-
-.wisdom-section {
-   padding: 42px 0 55px;
-   background: var(--sand-bg);
-   border-top: 1px solid var(--line);
-   border-bottom: 1px solid var(--line);
-}
-
-.wisdom-card {
-   max-width: 850px;
-   margin: 0 auto;
-   text-align: center;
-}
-
-.wisdom-card img {
-   width: 100%;
-   max-height: 470px;
-   object-fit: contain;
-   background: #cba66d;
-   border: 1px solid rgba(80, 53, 29, .12);
-}
-
-.wisdom-caption {
-   margin-top: 15px;
-   color: var(--muted);
-   font-family: var(--serif);
-   font-size: 15px;
-   font-style: italic;
-}
-
 /* FEATURED REFLECTION */
 
 .featured {
-  background: var(--deep-green);
+  background: linear-gradient(118deg, #183b32 0%, #285344 54%, #356c61 100%);
   color: var(--paper);
   padding: 65px 0;
+  position: relative;
+  overflow: hidden;
 }
 
 .featured-grid {
@@ -332,11 +346,11 @@ h1 em {
   border-top: 1px solid var(--line);
 }
 
-#story { background: var(--paper); }
-#journey { background: var(--sage-bg); }
-#work { background: var(--paper); }
-#writing { background: var(--sand-bg); }
-#leadership { background: var(--sage-bg); }
+#story { background: linear-gradient(135deg, #f7f5ed 0%, #f2f1e8 100%); }
+#journey { background: linear-gradient(135deg, #e8eee5 0%, #edf0e5 55%, #e2ebe4 100%); }
+#work { background: linear-gradient(135deg, #fffefa 0%, #f5f4ed 100%); }
+#writing { background: linear-gradient(135deg, #f2e8dc 0%, #f5eee5 52%, #eee8dc 100%); }
+#leadership { background: linear-gradient(135deg, #e8eee5 0%, #e6ece7 100%); }
 
 .section-heading {
   max-width: 780px;
@@ -461,9 +475,11 @@ h2 {
 }
 
 .work-card {
-  background: var(--white);
+  background: linear-gradient(145deg, #fffefa 0%, #f8f7f0 100%);
   padding: 27px;
   border: 1px solid var(--line);
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--sage), var(--ochre), var(--clay)) 1;
   min-height: 245px;
   transition: transform .35s ease, box-shadow .35s ease,
               border-color .35s ease;
@@ -501,6 +517,48 @@ h2 {
 }
 
 .work-card a:hover { color: var(--clay); }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 4px;
+}
+
+/* QUIET WISDOM STRIP */
+.wisdom-bar {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #183b32 0%, #285344 48%, #477f79 100%);
+  border-bottom: 1px solid rgba(255,255,255,.14);
+  white-space: nowrap;
+  padding: 8px 0;
+}
+.wisdom-track {
+  display: flex;
+  width: max-content;
+  animation: wisdom-scroll 42s linear infinite;
+  will-change: transform;
+}
+.wisdom-track a,
+.wisdom-track span {
+  flex: 0 0 auto;
+  padding-right: 110px;
+  color: #f2e8d5;
+  font-family: var(--serif);
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: .045em;
+}
+.wisdom-track a:hover {
+  color: #ffffff;
+}
+.wisdom-bar:hover .wisdom-track {
+  animation-play-state: paused;
+}
+@keyframes wisdom-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
 
 /* WRITING */
 
@@ -585,7 +643,7 @@ h2 {
 /* CONTACT */
 
 .contact {
-  background: var(--deep-green);
+  background: linear-gradient(115deg, #183b32 0%, #285344 48%, #477f79 100%);
   color: var(--paper);
   padding: 80px 0;
 }
@@ -623,71 +681,13 @@ h2 {
   border-color: var(--clay);
 }
 
-.contact-form {
-   max-width: 700px;
-   margin-top: 32px;
-   display: grid;
-   gap: 17px;
-}
-
-.contact-form label {
-   display: block;
-   margin-bottom: 7px;
-   color: #e4e9e1;
-   font-size: 11px;
-   font-weight: bold;
-   letter-spacing: .1em;
-   text-transform: uppercase;
-}
-
-.contact-form input,
-.contact-form textarea {
-   width: 100%;
-   padding: 14px 15px;
-   border: 1px solid rgba(255,255,255,.35);
-   border-radius: 2px;
-   background: rgba(255,255,255,.08);
-   color: white;
-   font: inherit;
-   font-size: 14px;
-}
-
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-   color: #c5d0c5;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-   outline: 2px solid #d1ad7b;
-   outline-offset: 2px;
-   border-color: #d1ad7b;
-}
-
-.contact-form textarea {
-   min-height: 145px;
-   resize: vertical;
-}
-
-.contact-form .btn {
-   justify-self: start;
-   cursor: pointer;
-   background: transparent;
-}
-
-.form-note {
-   margin: 0;
-   color: #c5d0c5;
-   font-size: 12px;
-}
-
 /* FOOTER */
 
 footer {
   padding: 27px 0;
   font-size: 11px;
   color: var(--muted);
-  background: var(--paper);
+  background: linear-gradient(90deg, #f7f5ed 0%, #edf0e7 50%, #f2e8dc 100%);
 }
 
 .footer-inner {
@@ -716,6 +716,11 @@ footer {
   .wrap { width: calc(100% - 34px); }
 
   .nav { min-height: 65px; }
+  .wisdom-bar { padding: 7px 0; }
+  .wisdom-track a, .wisdom-track span {
+    font-size: 10px;
+    padding-right: 75px;
+  }
   .menu { display: block; }
 
   .navlinks {
@@ -775,7 +780,7 @@ footer {
 
 @media(prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-
+  .wisdom-track { animation: none; }
   *, *::before, *::after {
     transition-duration: .01ms !important;
     animation-duration: .01ms !important;
@@ -787,11 +792,14 @@ footer {
 <body>
 
 <header>
+  <div class="wisdom-bar" aria-label="A reflection by Adama Coulibaly">
+    <div class="wisdom-track">
+      <a href="#home">“Wisdom is a path. Walk it, and pass it on.” — Adama Coulibaly</a>
+      <span aria-hidden="true">“Wisdom is a path. Walk it, and pass it on.” — Adama Coulibaly</span>
+    </div>
+  </div>
   <div class="wrap nav">
-    <a class="brand quote-brand" href="#home">
-      “Wisdom is a path. Walk it, and pass it on.”
-      <span>— Adama Coulibaly</span>
-    </a>
+    <a class="brand" href="#home">GUMISIRIZA</a>
 
     <button class="menu" aria-label="Toggle navigation"
       aria-expanded="false"
@@ -851,20 +859,6 @@ footer {
     </div>
   </div>
 
-</section>
-
-<!-- AFRICAN WISDOM -->
-
-<section class="wisdom-section" aria-label="African wisdom">
-  <div class="wrap">
-    <figure class="wisdom-card">
-      <img src="african-wisdom-birds.webp"
-           alt="Illustration of two birds flying across one another, with the African wisdom: Birds which fly without coordination beat each other's wings.">
-      <figcaption class="wisdom-caption">
-        A thought to carry along: wisdom is not only gathered; it is shared.
-      </figcaption>
-    </figure>
-  </div>
 </section>
 
 <!-- FEATURED REFLECTION -->
@@ -1289,33 +1283,21 @@ footer {
       to get in touch.
     </p>
 
-    <form class="contact-form"
-          action="https://formsubmit.co/byuma85@gmail.com"
-          method="POST">
-      <input type="hidden" name="_subject" value="New enquiry from gumisiriza.org">
-      <input type="hidden" name="_template" value="table">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="contact-details">
+      <a href="mailto:byuma85@gmail.com">
+        byuma85@gmail.com
+      </a>
 
-      <div>
-        <label for="enquiry-email">Your email address</label>
-        <input id="enquiry-email" type="email" name="email"
-               placeholder="you@example.com" autocomplete="email" required>
-      </div>
-
-      <div>
-        <label for="enquiry-message">Your message</label>
-        <textarea id="enquiry-message" name="message"
-                  placeholder="Briefly tell me what you would like to discuss..."
-                  required></textarea>
-      </div>
-
-      <button class="btn" type="submit">Send enquiry</button>
-      <p class="form-note">
-        Your message will be sent to me directly. I will get back to you by email.
-      </p>
-    </form>
+      <a href="tel:+256775264551">
+        +256 775 264 551
+      </a>
+    </div>
 
     <div class="actions">
+      <a class="btn" href="mailto:byuma85@gmail.com">
+        Send me an email
+      </a>
+
       <a class="btn"
          href="https://www.linkedin.com/in/micheal-gumisiriza-%F0%9F%87%BA%F0%9F%87%AC-21a28b116/"
          target="_blank" rel="noopener">
@@ -1357,6 +1339,9 @@ document.querySelectorAll(".navlinks a").forEach(link => {
   });
 });
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
