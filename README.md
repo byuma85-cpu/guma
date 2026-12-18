@@ -1224,7 +1224,7 @@ footer {
 
     <div>A journey of becoming.</div>
 
-    <div>gumisiriza.com</div>
+    <div>gumisiriza.org</div>
   </div>
 </footer>
 
